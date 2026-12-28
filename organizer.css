@@ -1,0 +1,31 @@
+#strategies{display:grid;grid-template-columns:minmax(260px,1fr) minmax(0,2.1fr);gap:4vw;align-items:start}
+#studio #strategies .method{width:100%;display:flex;text-align:left;align-items:center;justify-content:space-between;gap:12px;border-radius:0;border:0;border-top:1px solid var(--line);padding:17px 14px;font-size:clamp(18px,1.5vw,25px);letter-spacing:-.045em}
+.method small{display:block;letter-spacing:0;margin-top:3px}
+.method b{font-weight:400}
+#strategies .method:hover{background:#f2f0e8}
+#strategies .method[aria-pressed=true]{background:var(--ink);color:white}
+#studio .method[aria-pressed=true] small{color:var(--paper)}
+.method[aria-pressed=true] b{color:var(--orange)}
+#strategies .preview{background:#f4f2eb;padding:clamp(16px,2.6vw,42px);border-top:3px solid var(--ink);min-width:0}
+#strategies h3{margin:8px 0 18px;font-size:clamp(30px,3vw,52px)}
+#strategies .control,#strategies p{line-height:1.5}
+#strategies .summary{margin:22px 0 8px;padding-top:16px;border-top:1px solid var(--line)}
+#strategies .summary span{margin-right:auto}
+#strategies .rules{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.rules label,.inside label{font-size:14px;min-width:0}
+.rules label>*{display:block;margin-top:5px;width:130px}
+.rules label:has([data-field=cuts]){flex:1 1 170px}
+.rules [data-field=cuts]{width:100%}
+#plans .eyebrow{margin-top:20px}
+.plan{border-top:1px solid var(--line)}
+.plan .line{display:flex;align-items:center;gap:10px}
+#studio .plan .toggle{display:flex;align-items:center;flex:1;min-width:0;gap:14px;border:none;padding:18px 3px;font-size:21px;letter-spacing:-.04em;text-align:left}
+.plan .toggle span{flex:1}
+.plan .toggle small{letter-spacing:0}
+.plan .toggle:hover span{text-decoration:underline;text-underline-offset:4px}
+.inside{padding:14px;background:var(--paper)}
+.inside label{display:block;margin-bottom:16px}
+.inside label input{margin-left:4px}
+#strategies .commit{position:sticky;bottom:0;padding:15px 0;background:#f4f2eb;border-top:1px solid var(--line);margin-top:16px}
+#planError{color:#9c300a}
+@media(max-width:850px){#strategies{grid-template-columns:1fr;gap:22px}#strategies section:first-child{display:grid;grid-template-columns:1fr 1fr}#strategies section:first-child .eyebrow,#strategies .method:first-of-type{grid-column:1/-1}#studio #strategies .method{padding:12px 8px}#studio #strategies .method small{font-size:12px}#studio .plan .toggle{font-size:17px;gap:6px}.plan .line{gap:5px}#strategies .rules label{max-width:100%}#studio .plan .toggle small{font-size:12px}}
